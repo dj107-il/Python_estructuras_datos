@@ -20,7 +20,32 @@ A lo largo del proyecto se han trabajado diferentes conceptos fundamentales del 
 - Parámetros y argumentos
 - Return
 - Conjuntos
-- Dcostrings
+- Docstrings
+
+### Listas
+
+Estructuras ordenadas y modificables que permiten almacenar y manipular
+colecciones de elementos.
+
+### Tuplas
+
+Estructuras ordenadas e inmutables utilizadas para almacenar datos que
+no necesitan ser modificados.
+
+### Diccionarios
+
+Estructuras que almacenan información mediante pares clave-valor,
+permitiendo acceder y organizar los datos de manera eficiente.
+
+### Conjuntos
+
+Colecciones de elementos únicos que permiten realizar operaciones como
+unión, intersección y diferencia.
+
+### Comprehensions
+
+Técnicas que permiten crear listas, diccionarios y conjuntos de forma
+más compacta utilizando expresiones y condiciones.
 
 ## Evidencia de retos resueltos
 
@@ -226,3 +251,13 @@ formateado y calcular el gran total de ventas mediante `sum()`.
 **Resultado de ejecución:**
 
 ![Evidencia del reto de comprehensions](./images/reto5_comprehensions.png)
+
+## Reflexión final sobre el aprendizaje
+
+El desarrollo de esta actividad me permitió fortalecer mis conocimientos sobre las estructuras de datos en Python y comprender cómo utilizarlas para resolver diferentes problemas de programación.
+
+Durante los módulos estudié y puse en práctica **listas, tuplas, diccionarios, conjuntos y comprehensions**, aprendiendo las características y operaciones principales de cada una. Los retos permitieron aplicar estos conceptos en situaciones prácticas como la gestión de inventarios, catálogos de películas, análisis de ventas y procesamiento de datos.
+
+Además, comprendí la importancia de elegir la estructura de datos adecuada dependiendo del problema que se quiera solucionar. La práctica de estos ejercicios también me ayudó a mejorar mi lógica de programación, la organización del código y mi capacidad para analizar un problema antes de implementar una solución.
+
+En conclusión, esta actividad fue una base importante para continuar aprendiendo Python, ya que no solo permitió conocer la sintaxis de las estructuras de datos, sino también aprender a utilizarlas de manera práctica para construir soluciones funcionales.
